@@ -44,7 +44,7 @@ The fingerprint, face or code is checked by Android. The app learns only the ans
 
 ## Purchase
 
-The purchase is handled by Google Play. Google receives the payment details; we do not see them. The app learns one thing: whether the full set is paid for. The part of Google Play built into the app for payments may send Google service records about how the payment went; they hold nothing from the diary. Google's privacy policy: https://policies.google.com/privacy
+The purchase is handled by Google Play. Google receives the payment details; we do not see them. From Google Play the app learns the price of the full set, whether it is paid for, and how a purchase ended: completed, canceled, still being processed or failed, and for which reason. The part of Google Play built into the app for payments may send Google service records about how the payment went; they hold nothing from the diary. Google's privacy policy: https://policies.google.com/privacy
 
 ## Rating on Google Play
 
@@ -120,7 +120,7 @@ Ampulka — дневник уколов и таблеток с напомина�
 
 ## Покупка
 
-Покупку проводит Google Play. Платёжные данные получает Google, мы их не видим. Приложение узнаёт одно: оплачен ли полный набор. Часть Google Play, встроенная в приложение для оплаты, может отправлять Google служебные записи о том, как прошла оплата; записей дневника в них нет. Политика конфиденциальности Google: https://policies.google.com/privacy
+Покупку проводит Google Play. Платёжные данные получает Google, мы их не видим. От Google Play приложение узнаёт цену полного набора, оплачен ли он и чем кончилась покупка: прошла, отменена, ещё обрабатывается или не удалась, и по какой причине. Часть Google Play, встроенная в приложение для оплаты, может отправлять Google служебные записи о том, как прошла оплата; записей дневника в них нет. Политика конфиденциальности Google: https://policies.google.com/privacy
 
 ## Оценка в Google Play
 
